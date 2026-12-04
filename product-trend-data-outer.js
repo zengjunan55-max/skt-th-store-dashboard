@@ -11,4 +11,5 @@ window.__dashboardDataLoads.push((async () => {
   });
   await loadScript('./product-trend-data-outer.part1.js');
   await loadScript('./product-trend-data-outer.part2.js');
+  await loadScript('./product-trend-data-outer.part3.js');
 })());
