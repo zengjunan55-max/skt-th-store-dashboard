@@ -5,9 +5,9 @@
     "max": null
   },
   "store_inner": {
-    "count": 19515,
+    "count": 20060,
     "min": "2026-06-01",
-    "max": "2026-12-02"
+    "max": "2026-12-03"
   },
   "store_subsidy": {
     "count": 5106,
@@ -15,7 +15,7 @@
     "max": "2026-12-03"
   },
   "store_outer": {
-    "count": 148761,
+    "count": 148872,
     "min": "2026-01-01",
     "max": "2026-12-04"
   },
@@ -24,7 +24,7 @@
     "store-trend-data-outer.part2.js"
   ],
   "store_brand": {
-    "count": 35772,
+    "count": 35781,
     "min": "2026-01-01",
     "max": "2026-12-04"
   },
@@ -34,12 +34,12 @@
     "max": null
   },
   "product_inner": {
-    "count": 19450,
+    "count": 19560,
     "min": "2026-06-01",
-    "max": "2026-12-02"
+    "max": "2026-12-03"
   },
   "product_outer": {
-    "count": 148761,
+    "count": 148872,
     "min": "2026-01-01",
     "max": "2026-12-04"
   },
@@ -48,12 +48,12 @@
     "product-trend-data-outer.part2.js"
   ],
   "product_brand": {
-    "count": 35772,
+    "count": 35781,
     "min": "2026-01-01",
     "max": "2026-12-04"
   },
   "sp_tt": {
-    "count": 14992,
+    "count": 14994,
     "min": "2026-06-01",
     "max": "2026-12-03"
   }
